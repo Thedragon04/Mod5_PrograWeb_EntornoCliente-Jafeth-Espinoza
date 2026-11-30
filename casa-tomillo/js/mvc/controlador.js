@@ -10,7 +10,6 @@ class ControladorGrupo {
     }
   }
   actualizar() {
-    console.log(`${this.modelo.taller} · ${this.modelo.ocupados()} de 8`);
-    this.vista.mostrar(this.modelo.lista);
+    this.vista.mostrar(this.modelo);
   }
 }

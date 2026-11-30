@@ -639,37 +639,68 @@ CÓMO USAR ESTE BLOQUE (Clase 04)
 
 **Problema → ventaja** (complete con sus palabras)
 
-| Herramienta       | ¿Qué problema resuelve? | ¿Qué ventaja trae? |
-| ----------------- | ----------------------- | ------------------ |
-| Vector            |                         |                    |
-| Vector de objetos |                         |                    |
-| Función           |                         |                    |
-| forEach           |                         |                    |
-| map               |                         |                    |
-| filter            |                         |                    |
-| Clase             |                         |                    |
+| Herramienta       | ¿Qué problema resuelve?                                               | ¿Qué ventaja trae?                                        |
+| ----------------- | --------------------------------------------------------------------- | --------------------------------------------------------- |
+| Vector            | No estar definiendo variable por variable                             | Acomodacion de de varias variables en una sola            |
+| Vector de objetos | No tenemos que usar varios vectores                                   | Mas facil de manejar cuando son muchos datos              |
+| Función           | No tenemos que hacer lo mismo a cada rato                             | La puedes utilizar las veces que la necesites             |
+| forEach           | No tenemos que definir i ya lo recorre solo                           | Se recorre para cada elemento                             |
+| map               | genera un vector nuevo sin tocar el original                          | Generar mas vectores basado del original                  |
+| filter            | filtra el vector original y lo vuelve uno nuevo                       | Filtra los elementos del original o lo vuelve otro vector |
+| Clase             | Se pueden contruir objeto mas facilmente todos las mismas propiedades | Los objetos heredan las mismas caracteristicas cada uno   |
 
 **¿Qué muestra?** (prediga y luego compruebe en la consola)
 
-| #   | Código                                                                                       | Mi predicción | Comprobado |
-| --- | -------------------------------------------------------------------------------------------- | ------------- | ---------- |
-| 1   | `[3, 8, 1].map((n) => n * 2)`                                                                |               |            |
-| 2   | `[3, 8, 1].filter((n) => n > 2)`                                                             |               |            |
-| 3   | `const r = [3, 8, 1].forEach((n) => n * 2); r`                                               |               |            |
-| 4   | `[3, 8, 1].filter((n) => n > 5).map((n) => n + 1)`                                           |               |            |
-| 5   | `class A { constructor(n) { this.n = n; } doble() { return this.n * 2; } } new A(4).doble()` |               |            |
-| 6   | `const o = { n: 1 }; o.m`                                                                    |               |            |
+| #   | Código                                                                                       | Mi predicción    | Comprobado |
+| --- | -------------------------------------------------------------------------------------------- | ---------------- | ---------- |
+| 1   | `[3, 8, 1].map((n) => n * 2)`                                                                | 6, 16, 2         | 6, 16, 2   |
+| 2   | `[3, 8, 1].filter((n) => n > 2)`                                                             | 3, 8             | 3,8        |
+| 3   | `const r = [3, 8, 1].forEach((n) => n * 2); r`                                               | undefined        | undefined  |
+| 4   | `[3, 8, 1].filter((n) => n > 5).map((n) => n + 1)`                                           | 9                | 9          |
+| 5   | `class A { constructor(n) { this.n = n; } doble() { return this.n * 2; } } new A(4).doble()` | 8                | 8          |
+| 6   | `const o = { n: 1 }; o.m`                                                                    | null o errortype | undefined  |
 
 **Autoevaluación**
 
 | Indicador                                                                 | Sí  | Aún no |
 | ------------------------------------------------------------------------- | --- | ------ |
-| Explico por qué usar un vector de objetos en lugar de vectores paralelos. |     |        |
-| Elijo entre for, for...of y forEach y explico por qué.                    |     |        |
-| Reescribo un for + push con map y un for + if + push con filter.          |     |        |
-| Creo un objeto con propiedades y un método.                               |     |        |
-| Declaro una clase con constructor y la uso con new.                       |     |        |
-| Explico qué hace el modelo, la vista y el controlador.                    |     |        |
+| Explico por qué usar un vector de objetos en lugar de vectores paralelos. | si  |        |
+| Elijo entre for, for...of y forEach y explico por qué.                    | si  |        |
+| Reescribo un for + push con map y un for + if + push con filter.          | si  |        |
+| Creo un objeto con propiedades y un método.                               | si  |        |
+| Declaro una clase con constructor y la uso con new.                       | si  |        |
+| Explico qué hace el modelo, la vista y el controlador.                    | si  |        |
+
+</details>
+<details>
+<summary>▼<b>Clase 10 · 26/11/2026 · El DOM: árbol de nodos y selectores</b></summary>
+
+**El árbol de UA2/S10/arbol/index.html** (complete con ├─ y └─)
+
+`text body├─`
+
+**¿Qué muestra?** (UA2/S10/predice: prediga y luego compruebe)
+
+| #   | Código                                                      | Mi predicción   | Comprobado      |
+| --- | ----------------------------------------------------------- | --------------- | --------------- |
+| 1   | `document.getElementById("titulo").textContent`             | Menu del dia    | Menu del dia    |
+| 2   | `document.getElementsByClassName("plato").length`           | 2               | 2               |
+| 3   | `document.querySelector(".plato").textContent`              | olla de carne   | olla de carne   |
+| 4   | `document.querySelectorAll("li")[1].textContent`            | Arroz con leche | Arroz con leche |
+| 5   | `document.getElementById("precio").parentElement.tagName`   | body            | P               |
+| 6   | `p.textContent (después del innerHTML)`                     | Precio: ₡5 000  | Precio: ₡5 000  |
+| 7   | `document.getElementById("precio") (después del innerHTML)` | 4500            | null            |
+
+**Autoevaluación**
+
+| Indicador                                                      | Sí   | Aún no |
+| -------------------------------------------------------------- | ---- | ------ |
+| Explico qué es el DOM y dibujo un árbol de nodos.              |      | Aun no |
+| Busco un nodo por id y con querySelector.                      | si   |        |
+| Busco varios por clase, etiqueta, name y con querySelectorAll. | si   |        |
+| Distingo textContent de innerHTML.                             | Maso |        |
+| Creo un nodo y lo agrego con append.                           | si   |        |
+| Cambio la vista de la miniaplicación sin tocar el modelo.      | si   |        |
 
 </details>
 
