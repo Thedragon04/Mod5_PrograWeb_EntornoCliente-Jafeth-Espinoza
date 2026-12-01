@@ -5,7 +5,7 @@ const formulario = document.querySelector("#solicitud form");
 //la lista Tipo sesion select id
 const tipoSesion = document.getElementById("tipo");
 // Objeto que funciona como tabla de precios
-const precioTipo = { retrato: 45000, producto: 30000, evevnto: 120000 };
+const precioTipo = { retrato: 45000, producto: 30000, evento: 120000 };
 //Crea un texto de ayuda
 const ayudaTipo = document.createElement("small");
 //le coloca una clasepara que se visualice igual
@@ -13,7 +13,7 @@ ayudaTipo.className = "campo-ayuda";
 //agregar al selector padre
 tipoSesion.parentElement.append(ayudaTipo);
 //callback
-tipoSesion.addEventListener("chance", () => {
+tipoSesion.addEventListener("change", () => {
   const precio1 = precioTipo[tipoSesion.value];
   if (precio1 === undefined) {
     ayudaTipo.textContent = ""; //sin el precio se borra la ayuda
