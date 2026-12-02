@@ -10,6 +10,10 @@ class ControladorReservas {
     if (!this.modelo.agregar(nueva)) {
       //! no logico invierte el boleano
       this.vista.error(`Precio invalido para ${cliente}`);
+      return false; //S13 si no hubo error. validar la reserva
+    } else {
+      //borrar aviso anterior
+      this.vista.limpiarAviso();
     }
   }
   actualizar() {

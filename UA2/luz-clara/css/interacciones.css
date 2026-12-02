@@ -2,6 +2,7 @@
 se enlaza DESPUES de estilos.css en index, contacto, y galeria todas .html
 Aviso de error
 Texto blanco sobre un fondo rojo*/
+
 .aviso-error {
   color: var(--color-blanco);
   background-color: #b23a2e;
@@ -19,6 +20,7 @@ Texto blanco sobre un fondo rojo*/
     outline-color 0.3s,
     background-color 0.3s;
 }
+
 .tarjeta.resaltada {
   outline-color: var(--color-acento);
   background-color: #fbf3ec;
