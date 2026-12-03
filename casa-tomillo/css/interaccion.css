@@ -28,5 +28,22 @@
   width: 13.5rem;
 }
 
-.clases {
+.encima td,
+th {
+  color: var(--crema-alt);
+  background-color: var(verde);
+  /*aplica algo de relleno*/
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
+}
+
+.seleccionada td,
+th {
+  color: var(--crema-alt);
+  background-color: var(verde);
+  /*aplica algo de relleno*/
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
 }
