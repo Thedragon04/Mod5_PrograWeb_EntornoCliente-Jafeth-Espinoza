@@ -169,7 +169,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         <tr>
             <td align="center">S12</td>
             <td>Modificación de estilos con JavaScript</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td align="left">S13 Aprendimos como editar cambios visuales en el JS basandonos en lo que ya existe en el CSS vimos sus equivalentes en el JS y como ver si esta activo como cambiar su estado, como quitar o como volverlo a poner</td>
             <td align="center"><a href="UA2/S12/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S12/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
@@ -727,6 +727,33 @@ CÓMO USAR ESTE BLOQUE (Clase 04)
 | Uso eventos de teclado: keydown y keyup.                       | si   |        |
 | Uso input, change y submit en un formulario.                   | maso |        |
 | Conecto un formulario con el controlador de la miniaplicación. | si   |        |
+
+</details>
+
+<details>
+<summary>▼<b>Clase 13 · 02/12/2026 · Estilos con JavaScript</b></summary>
+
+**¿Qué muestra?** (UA2/S13/predice: prediga y luego compruebe)
+
+| #   | Código                                                              | Mi predicción | Comprobado |
+| --- | ------------------------------------------------------------------- | ------------- | ---------- |
+| 1   | `c.style.color (el color viene del <style>)`                        |               |            |
+| 2   | `c.style.color después de c.style.color = "red"`                    |               |            |
+| 3   | `c.classList.toggle("activa") (no la tiene)`                        |               |            |
+| 4   | `c.classList.contains("activa")`                                    |               |            |
+| 5   | `c.classList.toggle("activa") otra vez`                             |               |            |
+| 6   | `c.className después de add("x") dos veces`                         |               |            |
+| 7   | `document.body.children.length después de c.style.display = "none"` |               |            |
+
+**Autoevaluación**
+
+| Indicador                                                   | Sí  | Aún no |
+| ----------------------------------------------------------- | --- | ------ |
+| Cambio propiedades de caja, texto, color y fondo con style. |     |        |
+| Oculto y muestro con display y muevo con position.          |     |        |
+| Uso classList.add, remove, toggle y contains.               |     |        |
+| Explico por qué conviene classList para los estados.        |     |        |
+| Uso transition en el CSS para animar un cambio de clase.    |     |        |
 
 </details>
 
