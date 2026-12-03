@@ -1,0 +1,32 @@
+.aviso-error {
+  color: var(--crema-alt);
+  background-color: #b23a2e;
+  /*aplica algo de relleno*/
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.grupo-abierto {
+  color: var(--crema-alt);
+  background-color: var(--verde);
+  /*aplica algo de relleno*/
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
+  width: 13.5rem;
+}
+
+.grupo-lleno {
+  color: var(--crema-alt);
+  background-color: var(--terracota);
+  /*aplica algo de relleno*/
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radio);
+  font-weight: bold;
+  width: 13.5rem;
+}
+
+.clases {
+}
