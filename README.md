@@ -162,9 +162,9 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         <tr>
             <td align="center">S11</td>
             <td>Eventos</td>
-            <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA2/S11/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S11/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="left">Se utilizo para terminar las autonomas pendientes, S12 lo vimos en esta sesion aprendimos a como hacer que la pagina escuche lo que esta pasando si nosotros damos un click donde lo damos y que tecla estamos presionando</td>
+            <td align="center"><a href="UA2/S12/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S12/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S12</td>
@@ -701,6 +701,32 @@ CÓMO USAR ESTE BLOQUE (Clase 04)
 | Distingo textContent de innerHTML.                             | Maso |        |
 | Creo un nodo y lo agrego con append.                           | si   |        |
 | Cambio la vista de la miniaplicación sin tocar el modelo.      | si   |        |
+
+</details>
+
+<details>
+<summary>▼<b>Clase 12 · 30/11/2026 · Eventos</b></summary>
+
+**¿Qué pasa?** (prediga y luego compruebe en su sitio)
+
+| #   | Situación                                                         | Mi predicción        | Comprobado           |
+| --- | ----------------------------------------------------------------- | -------------------- | -------------------- |
+| 1   | `boton.addEventListener("click", avisar())`                       | undefined            | undefined            |
+| 2   | `boton.addEventListener("onclick", avisar)`                       | Nada creo            | Nada                 |
+| 3   | `form.addEventListener("submit", () => { … }) sin preventDefault` | se recarga la pagina | se recargo la pagina |
+| 4   | `Doble clic en un título de clic.js`                              | No entendi           |                      |
+| 5   | `"7" + 1 al leer personas sin Number`                             | 72                   | 72                   |
+
+**Autoevaluación**
+
+| Indicador                                                      | Sí   | Aún no |
+| -------------------------------------------------------------- | ---- | ------ |
+| Registro un evento con addEventListener.                       | si   |        |
+| Uso el objeto evento (type, target, key) y preventDefault.     | si   |        |
+| Uso eventos de mouse: click, dblclick, mouseover, mouseout.    | si   |        |
+| Uso eventos de teclado: keydown y keyup.                       | si   |        |
+| Uso input, change y submit en un formulario.                   | maso |        |
+| Conecto un formulario con el controlador de la miniaplicación. | si   |        |
 
 </details>
 
