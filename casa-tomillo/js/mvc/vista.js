@@ -13,11 +13,14 @@ class VistaGrupo {
     });
     estado.textContent = linea;
     console.log(linea);
-    if (grupo.ocupados() < 8) {
-      estado.classList.toggle("grupo-abierto");
+    const lleno = grupo.ocupados() < 8;
+    estado.classList.toggle("grupo-abierto", lleno);
+    estado.classList.toggle("grupo-lleno", !lleno);
+    /*     if (grupo.ocupados() < 8) {
+      estado.classList.toggle("grupo-abierto", lleno);
     } else {
-      estado.classList.toggle("grupo-lleno");
-    }
+      estado.classList.toggle("grupo-lleno", !lleno);
+    } */
   }
 
   error(texto) {

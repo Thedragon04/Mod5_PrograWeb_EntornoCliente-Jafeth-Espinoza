@@ -6,7 +6,12 @@ const filas = document.querySelectorAll("tbody tr");
 
 filas.forEach((fila) => {
   fila.addEventListener("mouseover", () => {
-    console.log("Esta el mouse encima?");
+    console.log();
+    fila.classList.add("encima");
+  });
+  fila.addEventListener("mouseout", () => {
+    console.log();
+    fila.classList.remove("encima");
   });
   fila.addEventListener("click", () => {
     const taller = fila.querySelector("th").textContent.trim();
