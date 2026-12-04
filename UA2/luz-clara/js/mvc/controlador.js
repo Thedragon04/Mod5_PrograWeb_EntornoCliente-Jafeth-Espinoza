@@ -21,4 +21,30 @@ class ControladorReservas {
     this.vista.mostrar(this.modelo.lista);
     this.vista.mostrarIngresos(this.modelo.ingresos());
   }
+  //NUEVO S15 Guardar: el vector del modelo, con texto JSON
+  //metodo guardar
+  guardar() {
+    //stringify para convertir el vector de objetos a texto
+    const texto = JSON.stringify(this.modelo.lista);
+    //guardar em localStorage
+    localStorage.setItem("luzclara.reservas", texto);
+    //cuantas claves se guardaron
+    console.log(`Guardadas: ${this.modelo.lista.length} reservas`);
+  }
+
+  //la nuevas guardadas remplazan a las de inicio
+  //nuevo metodo
+  cargar() {
+    const texto = localStorage.getItem("luzclara.reservas");
+    //validar por si no hay nada
+    if (texto === null) return false; //nada todavia
+    //tener objetos
+    const datos = JSON.parse(texto);
+    //vaciar el modelo para no duplicar datos
+    this.modelo.lista = [];
+    datos.forEach((r) => {
+      this.reservar(r.cliente, r.servicio, r.precio);
+    });
+    return true;
+  }
 }
