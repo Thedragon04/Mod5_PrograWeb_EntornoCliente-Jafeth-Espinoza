@@ -161,36 +161,36 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S11</td>
-            <td>Eventos</td>
-            <td align="left">Se utilizo para terminar las autonomas pendientes, S12 lo vimos en esta sesion aprendimos a como hacer que la pagina escuche lo que esta pasando si nosotros damos un click donde lo damos y que tecla estamos presionando</td>
+            <td>Dia para ponerse al dia</td>
+            <td align="left">Se utilizo para terminar las autonomas pendientes</td>
             <td align="center"><a href="UA2/S12/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S12/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S12</td>
-            <td>Modificación de estilos con JavaScript</td>
-            <td align="left">S13 Aprendimos como editar cambios visuales en el JS basandonos en lo que ya existe en el CSS vimos sus equivalentes en el JS y como ver si esta activo como cambiar su estado, como quitar o como volverlo a poner</td>
+            <td>Eventos</td>
+            <td align="left">Vimos en esta sesion aprendimos a como hacer que la pagina escuche lo que esta pasando si nosotros damos un click donde lo damos y que tecla estamos presionando</td>
             <td align="center"><a href="UA2/S12/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S12/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S13</td>
-            <td>Estados de controles: radio, checkbox y select</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td>Modificación de estilos con JavaScript</td>
+            <td align="left">Aprendimos como editar cambios visuales en el JS basandonos en lo que ya existe en el CSS vimos sus equivalentes en el JS y como ver si esta activo como cambiar su estado, como quitar o como volverlo a poner</td>
             <td align="center"><a href="UA2/S13/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S13/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S14</td>
-            <td>JSON: sintaxis, estructura y validadores</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td>Estados de controles: radio, checkbox y select</td>
+            <td align="left">Vimos propiedades de estado para los controles del nuestras paginas por ejemplo que la pagina sepa que le diste un check a una casilla para que un boton te deje avanzar, enviar, subir algo</td>
             <td align="center"><a href="UA2/S14/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S14/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S15</td>
-            <td>JSON y servicios web</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td>JSON y almacenamiento local</td>
+            <td align="left">Vimos como se utiliza el JSON que en esencia es un txt con otro formato que se utiliza para enviar y guardar datos tambien aprendimos el como guardar elementos en el sistema de almacenaje local lo cual puede ayudar en algunos tipos de paginas</td>
             <td align="center"><a href="UA2/S15/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S15/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
