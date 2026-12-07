@@ -12,7 +12,7 @@ textoDistancia.className = "estimado";
 zonaUbicacion.append(botonDistancia, textoDistancia);
 //La ubicacion del estudio para calcular distancia
 let estudio = null; //{lat,lng} del JSON
-fetch("data/sevicios.json")
+fetch("data/servicios.json")
   .then((respuesta) => respuesta.json())
   .then((datos) => {
     estudio = datos.ubicacion;
@@ -37,8 +37,9 @@ botonDistancia.addEventListener("click", () => {
         lng: posicion.coords.longitude,
       };
       //calculo
-      const km = kmEntre(aqui, estudio).toFixed(1);
+      const km = kmEntrega(aqui, estudio).toFixed(1);
       textoDistancia.textContent = `Esta a unos ${km} km del estudio.`;
+      console.log(`Distancia: ${km} km`);
     },
     //funcion de error
     (problema) => {
