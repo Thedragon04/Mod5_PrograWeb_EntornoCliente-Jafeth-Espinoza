@@ -45,3 +45,11 @@
   text-decoration: line-through;
   text-decoration-thickness: 1.5px;
 }
+.resumen-cupo {
+  margin-top: var(--esp-sm);
+  padding: 0.8rem 1.2rem;
+  font-weight: bold;
+  color: var(--verde);
+  background-color: var(--crema-alt);
+  border-left: 4px solid var(--terracota);
+}

@@ -1,3 +1,4 @@
+//Parte 1
 const opcionTaller = document.querySelector("#taller");
 const opcionNivel = document.querySelector(
   '#inscripcion input[value="avanzada"]',
@@ -18,7 +19,36 @@ function revisarNivel() {
       }
     }
   }
-  console.log(!opcionNivel.disabled);
+  console.log(opcionNivel.disabled);
 }
 opcionTaller.addEventListener("change", revisarNivel);
 revisarNivel();
+
+//Parte 2
+const resumenCupo = document.createElement("p");
+resumenCupo.className = "resumen-cupo";
+document.querySelector(".grupo-opciones").append(resumenCupo);
+const personas = document.getElementsByClassName("campo");
+
+function nivelElegido() {
+  for (const r of radiosNiveles) {
+    if (r.checked) {
+      return r.value;
+    }
+  }
+  return "";
+}
+function actualizarResumen() {
+  taller = opcionTaller.selectOption[0].textContent;
+  nivel = nivelElegido();
+  cantidad = Number(personas.value);
+  if (taller === undefined || nivel === "") {
+    resumenCupo.textContent = "Eliga el taller y nivel para verlo en vivo";
+    return;
+  }
+  resumenCupo.textContent = `${taller} · ${cantidad} cupos · ${nivel}`;
+  console.log(`${taller} · ${cantidad} cupos · ${nivel}`);
+}
+opcionTaller.addEventListener("change", actualizarResumen);
+radiosNiveles.forEach((r) => r.addEventListener("change", actualizarResumen));
+actualizarResumen();
