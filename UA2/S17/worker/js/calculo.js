@@ -6,9 +6,9 @@ function esPrimo(n) {
 }
 
 onmessage = (evento) => {
-  const limite = evento.data();
+  const limite = evento.data;
   let primos = 0;
-  for (let n = 2; n <= Number(limite.value); n++) {
+  for (let n = 2; n <= limite; n++) {
     // congela la página
     if (esPrimo(n)) primos++;
   }
