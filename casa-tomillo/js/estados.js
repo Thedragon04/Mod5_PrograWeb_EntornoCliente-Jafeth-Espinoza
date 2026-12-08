@@ -4,6 +4,11 @@ const opcionNivel = document.querySelector(
   '#inscripcion input[value="avanzada"]',
 );
 const radiosNiveles = document.getElementsByName("nivel");
+textosNivel = {
+  ninguno: "Ninguna",
+  basica: "Cocino en casa",
+  avanzada: "Formacion previa",
+};
 
 function revisarNivel() {
   const cocina = opcionTaller.value === "cocina";
@@ -28,18 +33,18 @@ revisarNivel();
 const resumenCupo = document.createElement("p");
 resumenCupo.className = "resumen-cupo";
 document.querySelector(".grupo-opciones").append(resumenCupo);
-const personas = document.getElementsByClassName("campo");
+const personas = document.querySelector('#inscripcion input[type="number"]');
 
 function nivelElegido() {
-  for (const r of radiosNiveles) {
+  for (const r of radioNivel) {
     if (r.checked) {
-      return r.value;
+      return r.value[textosNivel.textContent];
     }
   }
   return "";
 }
 function actualizarResumen() {
-  taller = opcionTaller.selectOption[0].textContent;
+  taller = opcionTaller.selectedOptions[0].textContent;
   nivel = nivelElegido();
   cantidad = Number(personas.value);
   if (taller === undefined || nivel === "") {
@@ -49,6 +54,8 @@ function actualizarResumen() {
   resumenCupo.textContent = `${taller} · ${cantidad} cupos · ${nivel}`;
   console.log(`${taller} · ${cantidad} cupos · ${nivel}`);
 }
+personas.addEventListener("change", actualizarResumen);
 opcionTaller.addEventListener("change", actualizarResumen);
 radiosNiveles.forEach((r) => r.addEventListener("change", actualizarResumen));
 actualizarResumen();
+console.log(nivelElegido());
