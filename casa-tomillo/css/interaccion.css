@@ -39,3 +39,9 @@
   color: var(--blanco);
   background-color: var(--verde);
 }
+.opcion-marca:disabled + .opcion-etiqueta {
+  opacity: 0.45; /*de aspecto apagado*/
+  cursor: not-allowed; /*Cursor prohibido*/
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+}
