@@ -4,11 +4,6 @@ const opcionNivel = document.querySelector(
   '#inscripcion input[value="avanzada"]',
 );
 const radiosNiveles = document.getElementsByName("nivel");
-textosNivel = {
-  ninguno: "Ninguna",
-  basica: "Cocino en casa",
-  avanzada: "Formacion previa",
-};
 
 function revisarNivel() {
   const cocina = opcionTaller.value === "cocina";
@@ -34,11 +29,16 @@ const resumenCupo = document.createElement("p");
 resumenCupo.className = "resumen-cupo";
 document.querySelector(".grupo-opciones").append(resumenCupo);
 const personas = document.querySelector('#inscripcion input[type="number"]');
+textosNivel = {
+  ninguna: "Ninguna",
+  basica: "Cocino en casa",
+  avanzada: "Formacion previa",
+};
 
 function nivelElegido() {
-  for (const r of radioNivel) {
+  for (const r of radiosNiveles) {
     if (r.checked) {
-      return r.value[textosNivel.textContent];
+      return textosNivel[r.value];
     }
   }
   return "";
