@@ -53,3 +53,8 @@
   background-color: var(--crema-alt);
   border-left: 4px solid var(--terracota);
 }
+
+.boton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

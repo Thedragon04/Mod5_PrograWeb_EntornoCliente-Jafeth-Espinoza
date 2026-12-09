@@ -28,7 +28,7 @@ revisarNivel();
 const resumenCupo = document.createElement("p");
 resumenCupo.className = "resumen-cupo";
 document.querySelector(".grupo-opciones").append(resumenCupo);
-const personas = document.querySelector('#inscripcion input[type="number"]');
+const personas = document.querySelector("#inscripcion input[type=number]");
 textosNivel = {
   ninguna: "Ninguna",
   basica: "Cocino en casa",
@@ -59,3 +59,18 @@ opcionTaller.addEventListener("change", actualizarResumen);
 radiosNiveles.forEach((r) => r.addEventListener("change", actualizarResumen));
 actualizarResumen();
 console.log(nivelElegido());
+
+//Parte 3
+const casillaAcepto = document.getElementById("acepto");
+const botonEnviar = document.querySelector("#inscripcion button[type=submit]");
+
+function actualizarEncioCT() {
+  botonEnviar.disabled = !casillaAcepto.checked;
+  console.log(`Boton funcional: ${!botonEnviar.disabled}`);
+}
+casillaAcepto.addEventListener("change", actualizarEncioCT);
+actualizarEncioCT();
+
+formulario.addEventListener("reset", () => {
+  botonEnviar.disabled = true;
+});
