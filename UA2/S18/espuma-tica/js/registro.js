@@ -14,7 +14,7 @@ class Registro {
     this.cantidad = Number(cantidad);
     this.extra = extra;
     // fecha: si no viene, new Date().toISOString()
-    this.fecha = fecha || new Date().toISONstring(); //para recuperar fechas guardadas
+    this.fecha = fecha || new Date().toISOString(); //para recuperar fechas guardadas
   }
 
   subtotal() {

@@ -68,16 +68,16 @@ function mostrarCatalogo() {
     li.textContent =
       `${x.nombre} . ${nombreCategoria(x.categoria)}` +
       ` . ¢${colones(x.precio)}`;
-  }
-  if (!x.disponible) {
-    li.classList.add("agotado");
-    li.textContent += " (agotado)";
-  }
-  if (x === destacado) {
-    li.classList.add("destacado");
-    listaCatalogo.prepend(li); // El destacado va primero
-  } else {
-    listaCatalogo.append(li);
+    if (!x.disponible) {
+      li.classList.add("agotado");
+      li.textContent += " (agotado)";
+    }
+    if (x === destacado) {
+      li.classList.add("destacado");
+      listaCatalogo.prepend(li); // El destacado va primero
+    } else {
+      listaCatalogo.append(li);
+    }
   }
   //solo disponibles
   const disponibles = elegidos.filter((x) => x.disponible);
@@ -85,7 +85,7 @@ function mostrarCatalogo() {
   const promedio =
     disponibles.length > 0 ? Math.round(suma / disponibles.length) : 0;
   resumenCatalogo.textContent =
-    `${disponibles.length} disponibles` + `promedio ¢${colones(promedio)}`;
+    `${disponibles.length} disponibles` + ` · promedio ¢${colones(promedio)}`;
 }
 
 function llenarSelect() {
@@ -97,7 +97,7 @@ function llenarSelect() {
       const op = document.createElement("option");
       op.value = x.codigo;
       op.textContent = `${x.nombre} (${colones(x.precio)})`;
-      setItem.append(op);
+      selItem.append(op);
     });
 }
 
@@ -120,10 +120,10 @@ function revisarFormulario() {
   // enviar.disabled = … (apagado si algo no está bien)
   // estimado: "Total estimado: ₡…" con registroDelFormulario().total()
   const nombreOk = cliente.value.trim().length >= 3;
-  const cantidadOk = Number(cantidad.value);
+  const cantidadOk = Number(cantidad.value) >= 1;
   cliente.classList.toggle("error", cliente.value.length > 0 && !nombreOk);
-  enviar.disabled = !(nombreOk && cantidadOk && setItem !== "");
-  if (cantidadOk && setItem.value !== "") {
+  enviar.disabled = !(nombreOk && cantidadOk && selItem !== "");
+  if (cantidadOk && selItem.value !== "") {
     estimado.textContent =
       "Total estimado: " + colones(registroDelFormulario().total());
   } else {
@@ -144,7 +144,7 @@ function mostrarRegistros() {
   listaRegistros.innerHTML = "";
   registros.forEach((r) => {
     const li = document.createElement("li");
-    location.textContent = r.resumen();
+    li.textContent = r.resumen();
     listaRegistros.append(li);
   });
 }
@@ -169,6 +169,7 @@ function cargarRegistros() {
 formulario.addEventListener("submit", (evento) => {
   evento.preventDefault();
   const nuevo = registroDelFormulario();
+  registros.push(nuevo);
   guardarRegistros();
   mostrarRegistros();
   console.log(`Registrado: ${nuevo.resumen()}`);
@@ -220,11 +221,12 @@ if (ubicacionGuardada !== null) {
 cargarRegistros();
 mostrarRegistros();
 
-fetch("data/servicios")
+fetch("data/servicios.json")
   .then((respuesta) => respuesta.json())
   .then((datos) => {
     catalogo = datos.servicios;
     console.log(`${datos.negocio}: ${catalogo.length} servicios`);
     mostrarCatalogo();
+    llenarSelect();
     revisarFormulario();
   });
