@@ -23,13 +23,15 @@ fetch("data/talleres.json")
       lista.append(li);
     });
     const cuposLibres = conCupo.reduce(
-      (suma, taller) => suma + taller.cupos,0);
+      (suma, taller) => suma + taller.cupos,
+      0,
+    );
     const primerPanaderia = conCupo.find(
-      (taller) => taller.taller === "Panaderia",
+      (taller) => taller.taller === "Panadería",
     );
     const detallePanaderia = primerPanaderia
       ? `Panaderia mas barata: ${primerPanaderia.nivel}`
-      : "Sin Panaderia con cupo";
+      : "Sin Panaderia mas barata";
     parrafo_.textContent = `${conCupo.length} talleres con cupo · ${cuposLibres} cupos libres · ${detallePanaderia}`;
     console.log(primerPanaderia);
   });
