@@ -1,0 +1,21 @@
+{
+  "negocio": "Rutas Ticas",
+  "tours": [
+    { "codigo": "TO-01", "nombre": "Día en Manuel Antonio", "categoria": "playa",
+      "precio": 45000, "disponible": true, "destacado": true },
+    { "codigo": "TO-02", "nombre": "Snorkel en Cahuita", "categoria": "playa",
+      "precio": 52000, "disponible": true, "destacado": false },
+    { "codigo": "TO-03", "nombre": "Volcán Poás", "categoria": "montana",
+      "precio": 38000, "disponible": true, "destacado": false },
+    { "codigo": "TO-04", "nombre": "Cerro Chirripó (2 días)", "categoria": "montana",
+      "precio": 95000, "disponible": false, "destacado": false },
+    { "codigo": "TO-05", "nombre": "Canopy en Monteverde", "categoria": "montana",
+      "precio": 48000, "disponible": true, "destacado": false },
+    { "codigo": "TO-06", "nombre": "San José histórico", "categoria": "ciudad",
+      "precio": 18000, "disponible": true, "destacado": false },
+    { "codigo": "TO-07", "nombre": "Cartago y Orosi", "categoria": "ciudad",
+      "precio": 32000, "disponible": true, "destacado": false },
+    { "codigo": "TO-08", "nombre": "Ruta del café", "categoria": "ciudad",
+      "precio": 28000, "disponible": false, "destacado": false }
+  ]
+}
