@@ -33,7 +33,7 @@ function nombreCategoria(categoria) {
     case "playa":
       return "Playa";
     case "montana":
-      return "Montana";
+      return "Montaña";
     case "ciudad":
       return "Ciudad";
     default:
@@ -58,7 +58,7 @@ function mostrarCatalogo() {
     //Crea un li y lo añade a la listacatalago revisa si esta agotado lo tacha y le pone al final (agotado)
     const li = document.createElement("li");
     //    crear un <li> con: nombre · categoría · precio
-    li.textContent = `${x.nombre} · ${x.categoria} · ${colones(x.precio)}`;
+    li.textContent = `${x.nombre} · ${nombreCategoria(x.categoria)} · ${colones(x.precio)}`;
     //    si NO está disponible: classList.add("agotado") y agregar " (agotado)"
     if (!x.disponible) {
       li.classList.add("agotado");
@@ -79,7 +79,7 @@ function mostrarCatalogo() {
   const promedio =
     disponibles.length > 0 ? Math.round(suma / disponibles.length) : 0; // muestra el promedio dependiendo de cada filtro mostrado
   // e) resumen: "N disponibles · promedio ₡X"
-  resumenCatalogo.textContent = `${disponibles.length} estan disponibles · promedio ${colones(promedio)}`;
+  resumenCatalogo.textContent = `${disponibles.length} disponibles · promedio ${colones(promedio)}`;
 }
 
 function llenarSelect() {
@@ -116,14 +116,14 @@ function revisarFormulario() {
   cliente.classList.toggle("error", cliente.value.length > 0 && !nombreOk); //Cambia a la propiedad de error mientras no se cumpla las condiciones
 
   // enviar.disabled = … (apagado si algo no está bien)
-  enviar.disabled = !(nombreOk && cantidadOk && selItem !== ""); //desabilita el boton mientras esto no se cumpla
+  enviar.disabled = !(nombreOk && cantidadOk && selItem.value !== ""); //desabilita el boton mientras esto no se cumpla
   // estimado: "Total estimado: ₡…" con registroDelFormulario().total()
-  if (cantidadOk && selItem !== "") {
+  if (cantidadOk && selItem.value !== "") {
     // si los dos se cumplen devuelve el estiamdo
     estimado.textContent =
       "Total estimado: " + colones(registroDelFormulario().total());
   } else {
-    estimado.textContent = "Total estimado: ¢0";
+    estimado.textContent = "Total estimado: ₡0";
   }
 }
 cliente.addEventListener("input", revisarFormulario); //Cada uno escucha su respectivo espacio para actulizar la funcion que necesite
@@ -184,7 +184,7 @@ formulario.addEventListener("submit", (evento) => {
 function mostrarUbicacion(u) {
   // "Ubicación guardada: lat, lng · fecha"
   textoUbicacion.textContent =
-    `Ubicacion guardada: ${u.lat}, ${u.lng}` +
+    `Ubicación guardada: ${u.lat}, ${u.lng}` +
     ` · ${new Date(u.fecha).toLocaleString("es-CR")}`; //Pone la ubicacion en pantalla
 }
 
@@ -192,7 +192,7 @@ function mostrarUbicacion(u) {
 // getCurrentPosition(éxito, error). En el éxito: objeto { lat, lng, fecha },
 // setItem con JSON.stringify y mostrarUbicacion. En el error: el mensaje.
 document.getElementById("ubicar").addEventListener("click", () => {
-  //eschucha el evento Si el navegador no tiene geolocalizacion avisa
+  //escucha el evento Si el navegador no tiene geolocalizacion avisa
   if (!("geolocation" in navigator)) {
     textoUbicacion.textContent = "Este navegador no tiene geolocalizacion";
     return;

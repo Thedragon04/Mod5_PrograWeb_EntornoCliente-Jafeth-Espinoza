@@ -42,6 +42,6 @@ class Registro {
     // "cliente · cantidad × nombre · ₡total · fecha"
     const Fecha = new Date(this.fecha).toLocaleDateString("es-CR");
     // Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
-    return `${this.cliente} · ${this.cantidad} x ${this.item.nombre} · ¢${this.total().toLocaleString("es-CR")} · ${Fecha}`;
+    return `${this.cliente} · ${this.cantidad} X ${this.item.nombre} · ₡${this.total().toLocaleString("es-CR")} · ${Fecha}`;
   }
 }
